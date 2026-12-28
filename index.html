@@ -10,9 +10,10 @@
       --text-color: #333333;
       --subtext-color: #1c1c1c;
       --link-blue: #0000ee;
-      --link-purple: #4b0082;
     }
+    
 
+    
     /* Automatic Dark Mode (when not manually overridden) */
     @media (prefers-color-scheme: dark) {
       :root:not([data-theme="light"]) {
@@ -20,7 +21,6 @@
         --text-color: #f0f0f0;
         --subtext-color: #cccccc;
         --link-blue: #6ea8fe;
-        --link-purple: #c29ffa;
       }
 
       /* Button previews Light Mode when page is automatically Dark */
@@ -55,12 +55,21 @@
     }
 
     h1 {
-      /* Scales smoothly between 2.2rem on mobile and 4.5rem on desktop */
+      /* to scale smoothly */
       font-size: clamp(2.2rem, 6vw, 4.5rem);
       font-weight: 700;
       line-height: 1.15;
       letter-spacing: -0.03em;
       margin: 0;
+    }
+    
+    ul {
+        font-size: clamp(1.1rem, 2.5vw, 1.5rem);
+        line-height: 1.5;
+        color: var(--subtext-color);
+        margin-top: 1.5rem;
+        padding-left: 1.5rem;
+        
     }
 
     p {
@@ -81,16 +90,11 @@
       opacity: 0.7;
     }
 
-    /* Custom link colors */
-    .link-purple {
-      color: var(--link-purple);
-    }
 
     .link-blue {
       color: var(--link-blue);
     }
 
-    /* Classic HTML button styled in the opposite theme */
     #theme-toggle {
       position: fixed;
       top: 1.5rem;
@@ -110,11 +114,12 @@
 
   <main>
     <h1>
-      Charlie Gilman is a <a href="https://www.linkedin.com/in/charles-gilman-a42a70328/" class="link-blue">student</a> and checks his <a href="mailto:gilmancm@bc.edu" class="link-blue">email</a>. He likes <a href="https://github.com/gilmancm" class = "link-blue">computers</a> and economic models.
+      Charlie Gilman is a <a href="https://www.linkedin.com/in/charles-gilman-a42a70328/" target ="_blank" rel="noopener noreferrer" class="link-blue">student</a> and checks his <a href="mailto:gilmancm@bc.edu" class="link-blue">email</a>. He likes <a href="https://github.com/gilmancm" target = "_blank" rel="noopener noreferrer" class = "link-blue">computers</a> and economic models.
     </h1>
-    <p>
-      - He's been teaching himself SQL
-    </p>
+    <ul>
+        <li>He's been teaching himself SQL</li>
+        <li>and CSS + HTML</li>
+    </ul>
   </main>
 
   <script>
